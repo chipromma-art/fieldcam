@@ -1,4 +1,4 @@
-const CACHE = 'fieldcam-v4';
+const CACHE = 'fieldcam-v5';
 const CORE = ['./', './index.html'];
 
 self.addEventListener('install', (e) => {
